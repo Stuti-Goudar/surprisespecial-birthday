@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Important Birthday Alert 🚨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Stage 1: The Prank Screen -->
+  <div class="card" id="stage1">
+    <h1>⚠️ System Warning ⚠️</h1>
+    <p id="introText">Alert: You are officially one year closer to complaining about back pain every morning.</p>
+    <div class="btn-group">
+      <button id="giftBtn">Claim Your Gift 🎁</button>
+      <button id="boringBtn">I'm Too Old</button>
+    </div>
+    <p id="taunt"></p>
+  </div>
+
+  <!-- Stage 2: The Birthday Reveal -->
+  <div class="card hidden" id="stage2">
+    <h1 id="bdayTitle">Happy Birthday, Dear! 🎉</h1>
+    <p>Click the cake below to blow out the candle:</p>
+    <div class="cake" id="cakeEmoji" title="Click me!">🎂</div>
+    <p id="candleStatus">🔥 Candle is lit!</p>
+    <div class="roast-box" id="roastText">
+      "Congratulations on surviving another trip around the sun and officially leveling up in age—even if your knees disagree."
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
