@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  color: #ffffff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 40px 30px;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #ffde59;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  color: #e0e0e0;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  min-height: 50px;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+#giftBtn {
+  background: #ff477e;
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 71, 126, 0.4);
+}
+
+#giftBtn:hover {
+  background: #ff2a68;
+}
+
+#boringBtn {
+  background: #4a4e69;
+  color: #cccccc;
+}
+
+#taunt {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ff9ebb;
+}
+
+.hidden {
+  display: none;
+}
+
+.cake {
+  font-size: 5rem;
+  margin: 15px 0;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s;
+}
+
+.cake:hover {
+  transform: scale(1.1);
+}
+
+#candleStatus {
+  font-size: 0.95rem;
+  color: #ffde59;
+}
+
+.roast-box {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+  font-style: italic;
+  color: #72efdd;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
